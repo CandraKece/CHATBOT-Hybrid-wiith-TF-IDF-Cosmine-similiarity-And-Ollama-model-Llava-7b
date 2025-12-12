@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>IA Assistant — QnA Rekayasa Instrumentasi & Automasi</title>
+
+<style>
+/* ================= GLOBAL THEME ================= */
+:root{
+  --primary: #4f8bff;
+  --primary-glow: rgba(79,139,255,0.35);
+  --bg-light: #f3f5fa;
+  --bg-dark: #0f0f12;
+  --glass-light: rgba(255,255,255,0.65);
+  --glass-dark: rgba(18,18,20,0.55);
+  --border-light: rgba(0,0,0,0.08);
+  --border-dark: rgba(255,255,255,0.06);
+  --text-light: #0f1724;
+  --text-dark: #eef2ff;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui;}
+body{display:flex;height:100vh;background:var(--bg-light);color:var(--text-light);transition:all .28s ease}
+body.dark{background:var(--bg-dark);color:var(--text-dark)}
+
+/* Sidebar */
+.sidebar{
+  width:300px;padding:18px;border-right:1px solid var(--border-light);
+  background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.45));
+  backdrop-filter: blur(10px);
+  overflow:auto;transition:width .28s ease, padding .28s ease;
+}
+body.dark .sidebar{
+  border-right:1px solid var(--border-dark);
+  background:linear-gradient(180deg, rgba(20,20,20,0.56), rgba(20,20,20,0.44));
+}
+
+.sidebar.collapsed{width:0;padding:0;overflow:hidden}
+
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.logo{
+  width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--primary),#2fb1ff);color:white;font-weight:700;font-size:18px;
+}
+.title{font-weight:700;font-size:18px}
+
+.newchat-btn{width:100%;padding:10px;border-radius:10px;border:none;background:var(--primary);color:white;font-weight:600;cursor:pointer;margin-bottom:12px;box-shadow:0 6px 18px var(--primary-glow)}
+.search-box{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06)}
+body.dark .search-box{border-color:rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:var(--text-dark)}
+
+.history-list{display:flex;flex-direction:column;gap:8px}
+.history-item{
+  padding:10px;border-radius:10px;background:rgba(0,0,0,0.04);cursor:pointer;border-left:4px solid transparent;transition:all .18s ease;
+}
+body.dark .history-item{background:rgba(255,255,255,0.02)}
+.history-item:hover{transform:translateX(6px);background:rgba(0,0,0,0.08)}
+
+/* Chat */
+.chat-wrap{flex:1;display:flex;flex-direction:column}
+
+.topbar{height:62px;display:flex;align-items:center;gap:12px;padding:0 18px;border-bottom:1px solid var(--border-light)}
+body.dark .topbar{border-bottom:1px solid var(--border-dark)}
+.menu-btn{font-size:20px;cursor:pointer}
+
+.actions{margin-left:auto;display:flex;gap:8px;align-items:center}
+
+.icon-btn{padding:8px;border-radius:8px;border:1px solid transparent;cursor:pointer}
+.icon-btn:hover{transform:scale(1.03)}
+
+/* messages */
+.messages{flex:1;padding:26px 28px;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.msg-row{display:flex;align-items:flex-end}
+.msg{max-width:78%;padding:12px 14px;border-radius:14px;line-height:1.45;word-wrap:break-word}
+.user-msg{margin-left:auto;background:linear-gradient(180deg,var(--primary),#3ca6ff);color:white}
+.bot-msg{margin-right:auto;background:rgba(0,0,0,0.06);border-left:4px solid var(--primary)}
+body.dark .bot-msg{background:rgba(255,255,255,0.04)}
+.msg.bot-msg{white-space:pre-line;} /* penting */
+
+.sks {
+  background: yellow;
+  color: black;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.typing .dot{display:inline-block;width:6px;height:6px;margin:0 3px;background:rgba(0,0,0,0.45);border-radius:50%;animation:dots 1s infinite}
+@keyframes dots{
+ 0%{opacity:0.2}
+ 50%{opacity:1}
+ 100%{opacity:0.2}
+}
+
+.input-area{padding:18px;border-top:1px solid var(--border-light);background:linear-gradient(180deg,rgba(255,255,255,0.7),rgba(255,255,255,0.6));display:flex;gap:12px}
+body.dark .input-area{background:linear-gradient(180deg,rgba(20,20,20,0.56),rgba(20,20,20,0.44));border-top:1px solid var(--border-dark)}
+
+#inputMsg{flex:1;padding:14px;border-radius:12px;border:1.5px solid rgba(0,0,0,0.08)}
+body.dark #inputMsg{background:rgba(30,30,30,0.6);color:white;border-color:rgba(255,255,255,0.06)}
+
+.send-btn{padding:12px 20px;border-radius:12px;background:var(--primary);color:white;border:none;font-weight:700}
+
+.empty-state{padding:40px;text-align:center;color:rgba(0,0,0,0.4)}
+body.dark .empty-state{color:rgba(255,255,255,0.18)}
+.msg-row {
+    display: flex;
+    align-items: start;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.msg-row.user { flex-direction: row-reverse; }
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.msg {
+    max-width: 75%;
+    padding: 10px 14px;
+    border-radius: 14px;
+}
+
+.user-msg {
+    background: #0075ff;
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+.bot-msg {
+    background: #e5e7eb;
+    border-bottom-left-radius: 4px;
+}
+.thread-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px; /* jarak antara judul & X */
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #f5f6f8;
+}
+
+.thread-delete {
+    color: #444;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 8px;
+    padding: 2px 6px; /* buat area klik lebih lebar */
+}
+
+.thread-delete:hover {
+    color: #d63031;
+}
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px; /* memberi jarak teks dan X */
+    padding: 10px 14px;
+    background: #f4f5f7;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.history-item:hover {
+    background: #e8e9eb;
+}
+
+.thread-title {
+    flex: 1; /* memastikan judul mendorong ikon ke kanan */
+}
+
+.delete-thread {
+    margin-left: 10px;
+    padding: 4px 8px; /* memperlebar area klik */
+    font-size: 16px;
+    cursor: pointer;
+    color: #444;
+    user-select: none;
+    border-radius: 4px;
+}
+
+.delete-thread:hover {
+    background: rgba(0,0,0,0.1);
+    color: #d63031;
+}
+.msg img {
+    max-width: 200px;
+    border-radius: 8px;
+    margin-top: 6px;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div id="sidebar" class="sidebar">
+  <div class="brand">
+    <div class="logo" id="logoIcon">🤖</div>
+    <div>
+      <div class="title">IA Assistant</div>
+      <div style="font-size:12px;color:rgba(0,0,0,0.55)">Rekayasa Instrumentasi & Automasi</div>
+    </div>
+  </div>
+
+  <button class="newchat-btn" onclick="newChat()">+ New chat</button>
+
+  <input id="searchHist" class="search-box" placeholder="Search chat..." oninput="renderHistory()">
+
+  <div id="historyList" class="history-list"></div>
+</div>
+
+<!-- CHAT -->
+<div class="chat-wrap">
+
+  <div class="topbar">
+    <div class="menu-btn" onclick="toggleSidebar()">☰</div>
+    <div class="title-top">IA Assistant</div>
+
+    <div class="actions">
+    <div class="icon-btn" id="quickBtn" title="Daftar Mata Kuliah">📚</div>
+
+
+      <div class="icon-btn" id="themeToggle" onclick="toggleTheme()">🌙</div>
+    </div>
+  </div>
+
+  <div id="messages" class="messages">
+      <div class="empty-state" id="emptyState">
+        Mulai percakapan dengan mengetik pertanyaan.
+      </div>
+  </div>
+
+  <div class="input-area">
+    <input type="file" id="imgInput" accept="image/*" style="display:none" onchange="sendImage()">
+    <button class="icon-btn" onclick="el('imgInput').click()">🖼️</button>
+    <textarea id="inputMsg" rows="1" placeholder="Tulis pertanyaan..."></textarea>
+    <button class="send-btn" onclick="sendMsg()">Kirim</button>
+    
+  </div>
+
+</div>
+
+<script>
+
+function el(id){ return document.getElementById(id); }
+
+// ======================================================
+// === STATE ===
+// ======================================================
+let chatHistory = [];
+let currentThreadIndex = null;
+let typingNode = null;
+
+// ======================================================
+// === UI: Pesan ===
+// ======================================================
+function autoScroll(){
+    const box = el("messages");
+    box.scrollTo({ top: box.scrollHeight, behavior: "smooth" });
+}
+
+function showEmptyState(show){
+    el("emptyState").style.display = show ? "block" : "none";
+}
+
+function appendUserMsg(txt){
+    showEmptyState(false);
+    el("messages").insertAdjacentHTML("beforeend", `
+        <div class="msg-row user">
+            <div class="avatar user-avatar">🧑</div>
+            <div class="msg user-msg">${txt}</div>
+        </div>
+    `);
+    autoScroll();
+}
+
+
+function appendBotMsg(reply){
+    showEmptyState(false);
+
+    let data;
+    try { data = JSON.parse(reply); }
+    catch { data = { reply }; }
+
+    let content = data.reply || reply;
+    let fileBtn = "";
+
+    if(data.download_url && data.filename){
+        fileBtn = `
+            <button class="file-btn" onclick="downloadFile('${data.download_url}')">
+                📎 ${data.filename}
+            </button>`;
+    }
+
+    el("messages").insertAdjacentHTML("beforeend", `
+        <div class="msg-row bot">
+            <div class="avatar bot-avatar">🤖</div>
+            <div class="msg bot-msg">${content}${fileBtn}</div>
+        </div>
+    `);
+    autoScroll();
+}
+
+function showTyping(){
+    hideTyping();
+    typingNode = document.createElement("div");
+    typingNode.className = "msg-row";
+
+    typingNode.innerHTML = `
+        <div class="msg bot-msg typing">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        </div>
+    `;
+
+    el("messages").appendChild(typingNode);
+    autoScroll();
+}
+
+function hideTyping(){
+    if(typingNode){
+        typingNode.remove();
+        typingNode = null;
+    }
+}
+
+function clearChat(){
+    el("messages").innerHTML = `
+        <div class="empty-state" id="emptyState">
+            Mulai percakapan...
+        </div>`;
+}
+
+// ======================================================
+// === CHAT THREAD HANDLING ===
+// ======================================================
+function generateSmartTitle(text){
+    let title = text
+        .replace(/^(apa|bagaimana|jelaskan|sebutkan|dimana|kapan|siapa)\s+/i, "")
+        .replace(/^\s*apa saja\s+/i, "")
+        .replace(/[?!.]+/g, "")
+        .trim();
+
+    if(title.length > 30){
+        title = title.slice(0,30).trim() + "…";
+    }
+
+    // fallback kalau kosong
+    if(title.length < 3){
+        title = text.slice(0,20) + "…";
+    }
+
+    return title.charAt(0).toUpperCase() + title.slice(1);
+}
+
+function startNewThread(firstMsg){
+    const title = generateSmartTitle(firstMsg);
+
+    chatHistory.unshift({
+        title,
+        messages: [{ sender: "user", text: firstMsg }]
+    });
+    currentThreadIndex = 0;
+    renderHistory();
+}
+
+function addUserToThread(txt){
+    if(currentThreadIndex === null){
+        startNewThread(txt);
+    } else {
+        chatHistory[currentThreadIndex].messages.push({ sender: "user", text: txt });
+
+        // update judul otomatis biar lebih pintar
+        chatHistory[currentThreadIndex].title = generateSmartTitle(
+            chatHistory[currentThreadIndex].messages[0].text
+        );
+    }
+    renderHistory();
+}
+
+function addBotToThread(txt){
+    chatHistory[currentThreadIndex].messages.push({ sender: "bot", text: txt });
+    renderHistory();
+}
+
+function renderHistory(){
+    const list = el("historyList");
+    list.innerHTML="";
+
+    const keyword = el("searchHist").value.toLowerCase();
+
+    chatHistory.forEach((thread, i) => {
+        if(keyword && !thread.title.toLowerCase().includes(keyword)) return;
+
+        const row = document.createElement("div");
+        row.className="history-item";
+        
+        row.innerHTML = `
+            <span class="thread-title">${thread.title}</span>
+            <span class="delete-thread">✖</span>
+        `;
+
+        // Klik judul untuk load chat
+        row.querySelector(".thread-title").onclick = () => {
+            currentThreadIndex = i;
+            loadThread();
+        };
+
+        // Klik delete untuk hapus
+        row.querySelector(".delete-thread").onclick = (event) => {
+            event.stopPropagation(); // cegah klik judul
+            deleteThread(i);
+        };
+
+        list.appendChild(row);
+    });
+}
+
+function loadThread(i){
+    currentThreadIndex = i;
+    clearChat();
+
+    chatHistory[i].messages.forEach(m => {
+        if(m.sender === "user") appendUserMsg(m.text);
+        else appendBotMsg(m.text);
+    });
+
+    renderHistory();
+}
+function deleteThread(index){
+    chatHistory.splice(index, 1);
+
+    if(index === currentThreadIndex){
+        if(chatHistory.length > 0){
+            currentThreadIndex = 0;
+            loadThread(0);
+        } else {
+            currentThreadIndex = null;
+            clearChat();
+        }
+    }
+    renderHistory();
+}
+// ======================================================
+// === REQUEST CHAT KE BACKEND ===
+// ======================================================
+async function sendMsg(){
+    const input = el("inputMsg");
+    const txt = input.value.trim();
+    if(!txt) return;
+
+    input.value = "";
+    appendUserMsg(txt);
+    addUserToThread(txt);
+    showTyping();
+
+    try {
+        const res = await fetch("/ask", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({ message: txt })
+        });
+
+        hideTyping();
+        const json = await res.json();
+        const botReply = JSON.stringify(json);
+
+        appendBotMsg(botReply);
+        addBotToThread(botReply);
+
+    } catch (err) {
+        hideTyping();
+        appendBotMsg("⚠ Terjadi kesalahan.");
+    }
+}
+
+
+
+async function sendImage() {
+    const file = el("imgInput").files[0];
+    if (!file) return;
+
+    // Buat preview gambar dulu
+    let imgURL = URL.createObjectURL(file);
+    appendUserImg(imgURL);
+    addUserToThread("📷 Gambar terkirim");
+
+    let formData = new FormData();
+    formData.append("file", file);
+    formData.append("prompt", "Analisa gambar ini!");
+
+    showTyping();
+
+    try {
+        const res = await fetch("/analyze-image", {
+            method: "POST",
+            body: formData
+        });
+
+        hideTyping();
+        const j = await res.json();
+        const reply = j.reply || "Tidak dapat menganalisa gambar.";
+
+        appendBotMsg(reply);
+        addBotToThread(reply);
+
+    } catch (err) {
+        hideTyping();
+        appendBotMsg("⚠ Gagal mengirim gambar.");
+    }
+}
+
+
+function appendUserImg(imgURL){
+    el("messages").insertAdjacentHTML("beforeend", `
+        <div class="msg-row user">
+            <div class="avatar user-avatar">🧑</div>
+            <div class="msg user-msg">
+                <img src="${imgURL}" style="max-width:200px;border-radius:10px;margin-bottom:5px;">
+                <div>📷 Gambar terkirim</div>
+            </div>
+        </div>
+    `);
+    autoScroll();
+}
+// ======================================================
+// === FITUR — SEMUA MATA KULIAH ===
+// ======================================================
+async function showAllCourses(){
+    if(currentThreadIndex === null){
+        startNewThread("Semua mata kuliah");
+    }
+    showTyping();
+    try {
+        const res = await fetch("/ask", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({message: "semua mata kuliah"})
+        });
+
+        const j = await res.json();
+        hideTyping();
+
+        const reply = j.reply || "Tidak ada data mata kuliah.";
+        
+        appendBotMsg(reply);
+        addBotToThread(reply);
+
+    } catch (err) {
+        hideTyping();
+        appendBotMsg("⚠ Error saat memuat mata kuliah.");
+    }
+}
+
+
+// ======================================================
+// === DOWNLOAD FILE ===
+// ======================================================
+function downloadFile(url){
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = url.split("/").pop();
+    a.click();
+}
+
+// ======================================================
+// === SIDEBAR & THEME ===
+// ======================================================
+function newChat(){
+    clearChat();
+    currentThreadIndex = null;
+    renderHistory();
+}
+
+function toggleSidebar(){
+    el("sidebar").classList.toggle("collapsed");
+}
+
+function toggleTheme(){
+    document.body.classList.toggle("dark");
+    el("themeToggle").textContent = document.body.classList.contains("dark") ? "☀️" : "🌙";
+}
+
+// Ganti tombol ⚡ menjadi Daftar Matkul
+el("quickBtn").onclick = showAllCourses;
+
+// ENTER untuk mengirim pesan, SHIFT+ENTER untuk baris baru
+el("inputMsg").addEventListener("keydown", function(e) {
+    if (e.key === "Enter" && !e.shiftKey) {
+        e.preventDefault();  // cegah newline
+        sendMsg();           // kirim pesan
+    }
+});
+
+// Init UI
+clearChat();
+document.addEventListener("click", () => {
+    document.querySelectorAll(".delete-thread").forEach((btn, idx) => {
+        btn.addEventListener("click", (e) => {
+            e.stopPropagation(); // mencegah open thread
+            deleteThread(idx);  // panggil fungsi hapus
+        });
+    });
+});
+
+</script>
+
+
+
+</body>
+</html>

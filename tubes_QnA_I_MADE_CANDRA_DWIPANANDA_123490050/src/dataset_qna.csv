@@ -1,0 +1,474 @@
+pertanyaan,jawaban
+
+"Rekayasa Instrumentasi dan Automasi itu jurusan tentang apa sih?","Rekayasa Instrumentasi dan Automasi adalah jurusan yang mempelajari bagaimana merancang dan mengoperasikan sistem instrumentasi dan otomasi, sehingga berbagai proses di industri bisa dimonitor dan dikendalikan secara otomatis dan lebih efisien."
+"Prodi Rekayasa Instrumentasi dan Automasi di ITERA berada di fakultas apa dan fokus pada bidang apa?","Program Studi Rekayasa Instrumentasi dan Automasi berada di bawah Fakultas Teknologi Industri ITERA dan fokus pada pengukuran besaran fisis, sistem kendali, serta otomasi proses industri."
+"Kapan Program Studi Rekayasa Instrumentasi dan Automasi ITERA resmi didirikan?","Program Studi Rekayasa Instrumentasi dan Automasi ITERA merupakan program studi yang relatif baru dan resmi dibuka pada tahun 2022."
+"Secara umum, apa saja yang dipelajari di Prodi Rekayasa Instrumentasi dan Automasi ITERA?","Secara umum, mahasiswa Prodi Rekayasa Instrumentasi dan Automasi ITERA mempelajari matematika dan fisika dasar, elektronika, sensor dan instrumentasi, sistem kontrol, otomasi industri, serta pemrograman dan teknologi informasi pendukung."
+"Siapa saja yang cocok masuk Prodi Rekayasa Instrumentasi dan Automasi?","Prodi Rekayasa Instrumentasi dan Automasi cocok untuk siswa yang tertarik dengan elektronika, pemrograman, sistem kontrol, dan dunia industri. Jika kamu suka memahami cara kerja mesin, sensor, dan sistem otomatis, maka Rekayasa Instrumentasi dan Automasi bisa jadi pilihan yang tepat."
+"Apa keunggulan Prodi Rekayasa Instrumentasi dan Automasi dibanding jurusan lain?","Salah satu keunggulan Prodi Rekayasa Instrumentasi dan Automasi adalah fokusnya yang spesifik pada instrumentasi dan otomasi yang sangat dibutuhkan di era Industri 4.0. Mahasiswa tidak hanya belajar teori, tetapi juga banyak latihan praktikum dan proyek yang relevan dengan kebutuhan industri."
+"Apakah di Prodi Rekayasa Instrumentasi dan Automasi hanya belajar teori saja?","Tidak. Di Prodi Rekayasa Instrumentasi dan Automasi, teori dan praktik berjalan seimbang. Selain kuliah di kelas, mahasiswa juga mengikuti praktikum di laboratorium dan mengerjakan proyek yang berkaitan dengan kasus nyata di industri."
+"Apakah Prodi Rekayasa Instrumentasi dan Automasi berkaitan dengan konsep Industri 4.0?","Ya, Prodi Rekayasa Instrumentasi dan Automasi sangat berkaitan dengan konsep Industri 4.0 karena membahas pengukuran, sistem kendali, otomasi, Internet of Things (IoT), dan integrasi sistem yang menjadi dasar pabrik cerdas."
+"Kalau saya tertarik robotik dan otomasi pabrik, apakah Prodi Rekayasa Instrumentasi dan Automasi cocok untuk saya?","Prodi Rekayasa Instrumentasi dan Automasi sangat cocok bagi kamu yang tertarik pada robotik dan otomasi pabrik, karena banyak mata kuliah yang membahas sensor, aktuator, sistem kontrol, dan otomasi yang menjadi dasar pengembangan sistem robotik dan produksi otomatis."
+"Mengapa saya harus memilih Program Studi Rekayasa Instrumentasi dan Automasi di ITERA?","Program Studi Rekayasa Instrumentasi dan Automasi (RIA) di ITERA menawarkan kombinasi keilmuan elektronika, sistem kontrol, dan otomasi yang sangat dibutuhkan di dunia industri modern. Mahasiswa tidak hanya belajar teori, tetapi juga banyak praktikum dan proyek yang langsung berkaitan dengan penerapan di lapangan."
+"Apa alasan utama banyak orang tertarik masuk Prodi Rekayasa Instrumentasi dan Automasi (RIA)?","Banyak calon mahasiswa tertarik ke Prodi Rekayasa Instrumentasi dan Automasi (RIA) karena prospek kerjanya luas di berbagai sektor industri, materinya relevan dengan perkembangan teknologi industri 4.0, dan banyak kesempatan untuk terlibat dalam proyek-proyek praktis yang menantang."
+"Kenapa Prodi Rekayasa Instrumentasi dan Automasi (RIA) dianggap menarik untuk generasi muda yang suka teknologi?","Prodi Rekayasa Instrumentasi dan Automasi (RIA) menarik bagi generasi muda yang suka teknologi karena di sini mereka belajar bagaimana membuat sistem yang mampu mengukur, memantau, dan mengendalikan proses secara otomatis. Hal tersebut sangat dekat dengan dunia robotik, IoT, dan industri pintar yang sedang berkembang pesat."
+"Apa yang membedakan Rekayasa Instrumentasi dan Automasi (RIA) dengan jurusan teknik lain di ITERA?","Rekayasa Instrumentasi dan Automasi (RIA) berbeda dengan jurusan teknik lain karena fokusnya ada pada instrumentasi dan otomasi. Jika jurusan lain mungkin lebih umum di kelistrikan atau komputer, RIA secara khusus mempelajari bagaimana sensor, aktuator, dan sistem kontrol bekerja bersama untuk mengotomasi proses di industri."
+"Apa perbedaan umum antara Rekayasa Instrumentasi dan Automasi dengan Teknik Elektro?","Secara umum, Teknik Elektro membahas kelistrikan dan elektronika secara luas, sedangkan Rekayasa Instrumentasi dan Automasi lebih mengarah pada sistem pengukuran, sensor, dan kendali otomatis. Di Program Studi Rekayasa Instrumentasi dan Automasi (RIA) mahasiswa lebih banyak mendalami cara membaca sinyal dari sensor dan menggunakannya untuk mengendalikan proses."
+"Apa bedanya Rekayasa Instrumentasi dan Automasi (RIA) dengan Teknik Informatika?","Teknik Informatika fokus pada pengembangan perangkat lunak, algoritma, dan sistem informasi, sedangkan Rekayasa Instrumentasi dan Automasi (RIA) fokus pada sistem fisik seperti sensor, aktuator, dan proses industri. Meskipun sama-sama bersentuhan dengan pemrograman, di RIA pemrograman lebih diarahkan untuk kendali dan pemantauan sistem fisik."
+"Apakah Prodi Rekayasa Instrumentasi dan Automasi (RIA) ada hubungannya dengan mekatronika atau robotika?","Ya, Prodi Rekayasa Instrumentasi dan Automasi (RIA) punya banyak irisan dengan mekatronika dan robotika karena sama-sama membahas integrasi antara mekanik, elektronika, dan kontrol. Di RIA, penekanannya lebih kuat pada aspek instrumentasi, pengukuran, dan sistem kontrol yang menjadi dasar dari robotik dan otomasi."
+"Mengapa instrumentasi dan otomasi penting bagi industri modern?","Instrumentasi dan otomasi penting karena memungkinkan proses industri berjalan lebih efisien, aman, dan konsisten. Dengan sistem pengukuran yang akurat dan kontrol otomatis, perusahaan dapat mengurangi kesalahan manusia, menghemat energi, dan meningkatkan kualitas produk."
+"Seberapa besar kaitan Prodi Rekayasa Instrumentasi dan Automasi (RIA) dengan konsep Industri 4.0?","Kaitan Prodi Rekayasa Instrumentasi dan Automasi (RIA) dengan Industri 4.0 sangat besar. Industri 4.0 menekankan konektivitas, otomatisasi, pemanfaatan data, dan sistem cerdas, sementara RIA membekali mahasiswa dengan kemampuan merancang dan mengoperasikan sistem instrumentasi dan kontrol yang menjadi tulang punggung industri cerdas."
+"Apakah di Program Studi Rekayasa Instrumentasi dan Automasi (RIA) juga belajar tentang Internet of Things (IoT)?","Di Prodi Rekayasa Instrumentasi dan Automasi (RIA), mahasiswa dikenalkan dengan konsep Internet of Things (IoT), terutama dalam konteks menghubungkan perangkat instrumentasi dan sistem kontrol ke jaringan sehingga data dapat dipantau dan dianalisis secara real time untuk mendukung pengambilan keputusan."
+"Apa yang dimaksud dengan instrumentasi dalam konteks Prodi Rekayasa Instrumentasi dan Automasi (RIA)?","Dalam konteks Prodi Rekayasa Instrumentasi dan Automasi (RIA), instrumentasi adalah ilmu dan teknik mengenai bagaimana mengukur besaran fisik seperti suhu, tekanan, aliran, dan lain-lain menggunakan sensor, kemudian mengolah sinyal tersebut agar bisa dipantau dan digunakan untuk mengendalikan proses."
+"Apa yang dimaksud dengan otomasi dalam Prodi Rekayasa Instrumentasi dan Automasi (RIA)?","Otomasi dalam Prodi Rekayasa Instrumentasi dan Automasi (RIA) mengacu pada penggunaan sistem kontrol, seperti PLC, mikrokontroler, dan komputer industri, untuk mengoperasikan mesin dan proses secara otomatis dengan intervensi manusia yang minimal. Tujuannya adalah meningkatkan efisiensi, konsistensi, dan keamanan operasi industri."
+"Apa peran lulusan Rekayasa Instrumentasi dan Automasi (RIA) di pabrik atau industri proses?","Lulusan Rekayasa Instrumentasi dan Automasi (RIA) berperan dalam merancang, mengoperasikan, dan memelihara sistem instrumentasi dan kontrol di pabrik. Mereka memastikan sensor bekerja dengan baik, sinyal terolah dengan benar, dan sistem kontrol mampu menjaga proses berjalan sesuai parameter yang diinginkan."
+"Apa contoh nyata penerapan ilmu Rekayasa Instrumentasi dan Automasi (RIA) di kehidupan sehari-hari?","Contoh sederhana penerapan ilmu Rekayasa Instrumentasi dan Automasi (RIA) adalah sistem pengendali suhu ruangan otomatis, sistem pengisian air otomatis di tangki, atau sistem produksi di pabrik yang berjalan dengan conveyor, sensor, dan aktuator. Di balik sistem itu ada prinsip instrumentasi dan otomasi yang dipelajari di RIA."
+"Bagaimana budaya belajar di Prodi Rekayasa Instrumentasi dan Automasi (RIA) secara umum?","Budaya belajar di Prodi Rekayasa Instrumentasi dan Automasi (RIA) cenderung menekankan pemahaman konsep dan latihan praktik. Mahasiswa didorong untuk tidak hanya mengerti teori, tetapi juga menguji langsung di laboratorium, mengerjakan proyek kelompok, dan terbiasa memecahkan masalah teknis secara sistematis."
+"Apakah di Prodi Rekayasa Instrumentasi dan Automasi (RIA) banyak tugas proyek atau praktik?","Ya, di Prodi Rekayasa Instrumentasi dan Automasi (RIA) cukup banyak tugas berbasis proyek dan praktikum. Hal ini sengaja dirancang agar mahasiswa terbiasa menerapkan teori yang dipelajari ke dalam sistem nyata, misalnya merancang rangkaian sensor, membuat sistem kendali sederhana, atau membangun prototipe otomatisasi kecil."
+"Apakah saya harus sangat jago matematika untuk kuliah di Rekayasa Instrumentasi dan Automasi (RIA)?","Matematika memang penting di Rekayasa Instrumentasi dan Automasi (RIA) karena banyak materi yang berhubungan dengan analisis sinyal, sistem kontrol, dan pemodelan. Namun yang lebih penting adalah kemauan untuk belajar dan berlatih. Dengan belajar bertahap dan banyak latihan, kemampuan matematika bisa berkembang seiring waktu."
+"Kalau saya belum terlalu jago elektronika, apakah masih bisa kuliah di Rekayasa Instrumentasi dan Automasi (RIA)?","Masih bisa. Di awal perkuliahan, kamu akan mendapat mata kuliah dasar yang membantu membangun pemahaman elektronika dari level dasar. Yang penting kamu punya minat untuk belajar, tidak takut mencoba, dan mau aktif bertanya saat ada materi yang belum dipahami."
+"Apa harapan Prodi terhadap mahasiswa Rekayasa Instrumentasi dan Automasi (RIA) selama kuliah?","Prodi berharap mahasiswa Rekayasa Instrumentasi dan Automasi (RIA) aktif belajar, tidak hanya mengandalkan materi di kelas, tetapi juga eksplorasi mandiri dan kerja kelompok. Mahasiswa didorong untuk kritis, kreatif, mampu bekerja sama, dan terbuka dengan perkembangan teknologi baru di bidang instrumentasi dan otomasi."
+"Apa gambaran umum profil lulusan Prodi Rekayasa Instrumentasi dan Automasi (RIA)?","Secara umum, lulusan Prodi Rekayasa Instrumentasi dan Automasi (RIA) diharapkan memiliki kemampuan merancang dan menganalisis sistem instrumentasi, memahami prinsip sistem kontrol, mampu menggunakan perangkat keras dan perangkat lunak untuk otomasi, serta siap beradaptasi dengan berbagai teknologi industri yang terus berkembang."
+"Apa saja soft skill yang dibentuk selama kuliah di Rekayasa Instrumentasi dan Automasi (RIA)?","Selain kemampuan teknis, mahasiswa Rekayasa Instrumentasi dan Automasi (RIA) juga dilatih untuk memiliki soft skill seperti kerja sama tim, komunikasi teknis, pemecahan masalah, kemampuan presentasi, dan manajemen waktu. Soft skill ini penting agar lulusan siap berinteraksi dengan berbagai pihak di dunia kerja."
+"Apa saja prospek kerja lulusan Rekayasa Instrumentasi dan Automasi (RIA)?","Lulusan Rekayasa Instrumentasi dan Automasi (RIA) memiliki prospek kerja yang luas di berbagai sektor industri, seperti pabrik manufaktur, industri proses, migas, pembangkit listrik, otomasi bangunan, serta perusahaan integrator sistem. Mereka dapat terlibat dalam perancangan, instalasi, pengoperasian, dan pemeliharaan sistem instrumentasi dan kontrol."
+"Setelah lulus dari Rekayasa Instrumentasi dan Automasi, saya bisa bekerja di mana saja?","Setelah lulus dari Rekayasa Instrumentasi dan Automasi, kamu bisa bekerja di pabrik manufaktur, industri kimia, petrokimia, minyak dan gas, pembangkit listrik, perusahaan otomasi industri, hingga perusahaan konsultan teknik. Lulusan juga berpeluang berkarier di perusahaan teknologi yang bergerak di bidang Internet of Things (IoT) dan sistem cerdas."
+"Bidang apa saja yang bisa dimasuki lulusan Rekayasa Instrumentasi dan Automasi (RIA)?","Lulusan Rekayasa Instrumentasi dan Automasi (RIA) dapat memasuki bidang instrumentasi, otomasi proses, kontrol kualitas, pemeliharaan sistem, perancangan sistem kendali, hingga bidang research and development (R&D) di perusahaan yang mengembangkan produk dan solusi teknologi industri."
+"Jabatan atau posisi kerja apa yang cocok untuk lulusan Rekayasa Instrumentasi dan Automasi?","Beberapa jabatan yang cocok untuk lulusan Rekayasa Instrumentasi dan Automasi antara lain Instrumentation Engineer, Automation Engineer, Control Engineer, Maintenance Engineer, SCADA Engineer, dan System Integrator. Di beberapa perusahaan, lulusan juga dapat berperan sebagai engineer yang menangani proyek-proyek otomasi dan digitalisasi proses."
+"Apakah lulusan Rekayasa Instrumentasi dan Automasi bisa bekerja di sektor energi atau migas?","Ya, lulusan Rekayasa Instrumentasi dan Automasi sangat berpeluang bekerja di sektor energi dan migas, karena di sektor tersebut banyak digunakan sistem instrumentasi dan kontrol untuk memantau tekanan, suhu, aliran, level fluida, serta mengendalikan proses produksi secara otomatis."
+"Apakah lulusan Rekayasa Instrumentasi dan Automasi bisa bekerja di bidang non-industri, misalnya di IT atau startup?","Bisa. Dengan bekal pemrograman, pemahaman sensor, dan sistem kendali, lulusan Rekayasa Instrumentasi dan Automasi juga dapat berkontribusi di perusahaan IT, startup teknologi, maupun perusahaan yang mengembangkan solusi berbasis IoT, smart devices, dan sistem monitoring berbasis data."
+"Apa saja tantangan yang mungkin dihadapi lulusan Rekayasa Instrumentasi dan Automasi di dunia kerja?","Beberapa tantangan yang mungkin dihadapi lulusan Rekayasa Instrumentasi dan Automasi di dunia kerja antara lain mengikuti perkembangan teknologi yang cepat, memahami kebutuhan spesifik industri tempat bekerja, serta kemampuan beradaptasi dengan sistem dan perangkat baru yang terus bermunculan."
+pertanyaan,jawaban
+"Apa itu Rekayasa Instrumentasi dan Automasi?","Rekayasa Instrumentasi dan Automasi (RIA) adalah program studi di ITERA yang berfokus pada pengukuran besaran fisik, sistem kontrol, dan otomasi proses industri."
+"Apa fokus utama Prodi RIA ITERA?","Prodi RIA fokus pada sensor dan instrumentasi, sistem kendali, otomasi industri, integrasi IoT, dan pemrosesan sinyal."
+"Kapan Prodi Rekayasa Instrumentasi dan Automasi ITERA didirikan?","Prodi RIA ITERA resmi dibuka pada tahun 2022 sebagai bagian dari Fakultas Teknologi Industri."
+"RIA berada di fakultas mana?","RIA berada di bawah Fakultas Teknologi Industri (FTI) ITERA."
+"Apa tujuan pendidikan Prodi RIA ITERA?","Tujuannya menghasilkan lulusan yang menguasai sistem pengukuran, kontrol, otomasi, dan teknologi industri modern."
+"Berapa jumlah dosen di Prodi RIA ITERA?","Saat ini terdapat sekitar 14 dosen tetap yang mengajar di Rekayasa Instrumentasi dan Automasi ITERA."
+"Berapa jumlah mahasiswa Prodi RIA ITERA?","Jumlah mahasiswa aktif RIA sekitar 250–300 mahasiswa dari berbagai angkatan."
+"Apa saja mata kuliah dasar di RIA?","Matkul dasar RIA meliputi Kalkulus, Fisika Dasar, Kimia Dasar, Pemrograman Dasar, dan Rangkaian Listrik."
+"Mata kuliah apa saja yang khas di RIA?","Matkul khas RIA: Sensor dan Transduser, Sistem Kendali, PLC, SCADA, Pengolahan Sinyal, Otomasi Industri, Instrumentasi Proses."
+"Apa itu instrumentasi industri?","Instrumentasi industri adalah ilmu tentang pengukuran besaran fisik menggunakan sensor untuk mengendalikan suatu proses."
+"Apa itu otomasi industri?","Otomasi industri adalah penggunaan sistem kontrol seperti PLC, robotik, dan SCADA untuk mengoperasikan mesin secara otomatis."
+"Apa itu PLC?","PLC adalah komputer industri yang digunakan untuk mengontrol proses otomatis dengan logika ladder diagram."
+"Apa itu SCADA?","SCADA adalah sistem kontrol terpusat yang digunakan untuk memantau dan mengendalikan proses industri jarak jauh."
+"Apa itu kontrol PID?","Kontrol PID adalah algoritma pengendalian yang terdiri dari Proporsional, Integral, dan Derivatif untuk menjaga kestabilan suatu sistem."
+"Apa itu sensor ultrasonik?","Sensor ultrasonik adalah sensor jarak yang bekerja dengan memancarkan gelombang ultrasonik dan menghitung waktu pantulannya."
+"Apa saja contoh sensor yang dipelajari?","Sensor suhu, sensor cahaya, sensor tekanan, sensor ultrasonik, sensor arus, dan sensor level."
+"Apa itu aktuator?","Aktuator adalah perangkat yang mengubah sinyal listrik menjadi gerakan seperti motor, katup solenoid, atau pneumatik."
+"Apa saja fasilitas laboratorium RIA?","RIA memiliki laboratorium sensor & instrumentasi, lab kontrol & otomasi, lab PLC & SCADA, serta lab komputer pemrograman."
+"Bagaimana prosedur peminjaman alat laboratorium?","Mahasiswa mengisi formulir peminjaman, meminta persetujuan dosen/lab assistant, dan mengembalikan alat sesuai waktu yang ditentukan."
+"Apa itu Kerja Praktik (KP)?","Kerja Praktik adalah kegiatan magang mahasiswa RIA di perusahaan atau industri untuk menerapkan ilmu instrumentasi dan otomasi."
+"Kapan mahasiswa bisa mengambil KP?","KP biasanya diambil pada semester 6 setelah mahasiswa menyelesaikan mata kuliah dasar instrumentasi dan kontrol."
+"Apa itu Sempro (Seminar Proposal)?","Sempro adalah presentasi proposal tugas akhir untuk menjelaskan rencana riset."
+"Apa syarat mengikuti Sempro?","Syarat utama: SKS minimal ±100, memiliki topik TA, dan menyelesaikan mata kuliah metodologi penelitian."
+"Apa itu Semhas (Seminar Hasil)?","Semhas adalah presentasi hasil penelitian tugas akhir sebelum sidang akhir."
+"Apa itu sidang tugas akhir?","Sidang TA adalah ujian akhir di mana mahasiswa mempertahankan hasil penelitiannya di depan penguji."
+"Bidang penelitian apa yang ada di RIA?","Bidangnya meliputi IoT industri, sensor cerdas, robotika dasar, otomasi pabrik, energi terbarukan, smart manufacturing."
+"Apa prospek kerja lulusan RIA?","Lulusan dapat bekerja sebagai Instrument Engineer, Automation Engineer, Control Engineer, SCADA Engineer, Quality Control Engineer, dan System Integrator."
+"Apakah lulusan RIA bisa bekerja di migas?","Ya, lulusan RIA sangat dibutuhkan di migas karena banyak menggunakan sistem instrumentasi dan kontrol."
+"Apa saja industri yang banyak memakai lulusan RIA?","Migas, pabrik kimia, manufaktur, otomotif, energi, pembangkit listrik, farmasi, makanan & minuman."
+"Apa itu Internet of Things (IoT) dalam konteks RIA?","IoT adalah integrasi sensor dan perangkat kontrol ke internet untuk monitoring dan kontrol jarak jauh."
+"Apa hubungan RIA dengan Industri 4.0?","RIA mempelajari otomasi, sensor, dan integrasi sistem yang merupakan tulang punggung Industri 4.0."
+"Apa itu HART protocol?","HART adalah protokol komunikasi digital yang digunakan untuk berkomunikasi dengan instrumen industri."
+"Apa itu Modbus?","Modbus adalah protokol komunikasi yang umum digunakan pada PLC, sensor industri, dan SCADA."
+"Apa itu Pneumatik?","Pneumatik adalah sistem aktuasi yang menggunakan udara bertekanan untuk menghasilkan gerakan."
+"Apa bedanya kontrol open-loop dan closed-loop?","Open-loop tidak menggunakan umpan balik, sedangkan closed-loop menggunakan sensor untuk mengatur output secara otomatis."
+"Apa itu DCS?","DCS adalah Distributed Control System, sistem kontrol besar yang digunakan untuk pabrik skala besar seperti pembangkit listrik."
+"Apa perbedaan PLC dan DCS?","PLC untuk kontrol cepat skala kecil-menengah, DCS untuk kontrol kompleks skala besar dan penyebaran sistem."
+"Apa itu Kalibrasi?","Kalibrasi adalah proses membandingkan sensor atau alat ukur dengan standar untuk memastikan akurasi."
+"Apa manfaat kalibrasi?","Kalibrasi memastikan pembacaan sensor akurat sehingga proses pabrik berjalan aman dan efisien."
+"Apa itu akuisisi data?","Akuisisi data (DAQ) adalah pengambilan data fisik dari sensor untuk dianalisis atau dikontrol."
+"Apa itu pengolahan sinyal?","Pengolahan sinyal adalah teknik memanipulasi sinyal sensor untuk meningkatkan kualitas atau mengekstrak informasi."
+"Apa itu Raspberry Pi dalam otomasi?","Raspberry Pi digunakan untuk edge computing, kontrol ringan, dan gateway IoT di industri."
+"Apa itu ESP32 dalam RIA?","ESP32 adalah mikrokontroler IoT yang sering digunakan untuk sistem monitoring sensor dan pengendalian wireless."
+"Apa saja software yang dipakai prodi RIA?","Beberapa software: MATLAB, LabVIEW, TIA Portal, CX-Programmer, Codesys, Arduino IDE."
+"Apakah ada praktikum PLC?","Ya, RIA memiliki praktikum PLC yang mencakup ladder diagram, timer-counter, motor control, dan HMI."
+"Apakah ada praktikum SCADA?","Ada. Praktikum SCADA menggunakan software seperti Wonderware/WinCC/TIA Portal."
+"Apakah RIA mempelajari robotika?","RIA mempelajari robotika dasar, aktuator, kontrol motor, dan integrasi sensor."
+"Apakah RIA mempelajari AI?","RIA tidak fokus ke AI murni, tetapi AI terapan seperti kontrol cerdas dan prediksi sensor dapat digunakan dalam riset."
+"Apakah mahasiswa RIA belajar pemrograman?","Ya, mahasiswa belajar Python, C/C++, IoT, pemrograman mikrokontroler, dan scripting PLC."
+"Siapa Ketua Program Studi RIA?","Ketua Program Studi RIA dapat berubah tiap periode. Cek website resmi untuk pembaruan terbaru.https://ia.itera.ac.id/"
+"Bagaimana cara mendaftar ke RIA ITERA?","Pendaftaran melalui jalur SNBP, SNBT, atau Mandiri ITERA."
+"Apakah Prodi RIA mendukung kegiatan praktikum intensif?","Ya. Hampir semua matkul inti memiliki praktikum."
+"Apa itu sistem minimum mikrokontroler?","Sistem minimum adalah rangkaian dasar untuk menjalankan mikrokontroler seperti AVR atau ESP32."
+"Apa itu transduser?","Transduser adalah perangkat yang mengubah energi fisik menjadi sinyal listrik."
+"Apa perbedaan sensor dan transduser?","Sensor mendeteksi besaran fisik, transduser mengubah energi dari satu bentuk ke bentuk lain."
+"Apa itu variabel proses?","Variabel proses adalah parameter industri seperti tekanan, suhu, level, dan aliran."
+"Apa itu loop kontrol?","Loop kontrol adalah siklus sinyal dari sensor → controller → aktuator → proses."
+"Bagaimana RIA berperan dalam smart factory?","RIA berperan melalui otomasi, sensor cerdas, digitalisasi proses, dan SCADA."
+"Apakah lulusan RIA bisa menjadi dosen?","Bisa, dengan melanjutkan studi S2 pada bidang instrumentasi, kontrol, atau otomasi."
+"Apakah RIA cocok untuk yang suka elektronik?","Sangat cocok, karena banyak belajar sensor, rangkaian, dan kontrol elektronik."
+"Apakah RIA cocok untuk perempuan?","Sangat cocok. Banyak mahasiswa perempuan yang sukses di bidang kontrol dan otomasi."
+"Syarat mengikuti sempro di Rekayasa Instrumentasi dan Automasi ITERA apa saja?","Syarat Sempro RIA meliputi: (1) Lulus minimal 100 SKS, (2) Sudah memiliki topik dan judul Tugas Akhir, (3) Sudah bimbingan minimal 3 kali dengan dosen pembimbing, (4) Mengumpulkan proposal lengkap bab 1–3, (5) Mendapat persetujuan pembimbing untuk seminar."
+"syarat sempro rekinsa","Syarat Sempro RIA meliputi: lulus minimal 100 SKS, memiliki topik Tugas Akhir, proposal selesai bab 1–3, dan sudah mendapat persetujuan dosen pembimbing."
+"apa itu rekayasa instrumentasi dan automasi","Program Studi Rekayasa Instrumentasi dan Automasi (RIA) mempelajari pengukuran, sistem kendali, otomasi industri, sensor, aktuator, SCADA, PLC, IoT, robotik dasar, dan pengolahan sinyal."
+"apa itu rekinsa","Rekayasa Instrumentasi dan Automasi adalah bidang teknik yang menggabungkan ilmu pengukuran (instrumentasi) dan otomatisasi untuk merancang, membangun, dan mengoperasikan sistem cerdas yang mengukur, mengontrol, serta mengotomatisasi proses industri atau sistem kompleks, mempersiapkan lulusan untuk menjadi ahli di industri 4.0 dengan prospek kerja luas di manufaktur, energi, hingga pemerintahan."
+"rekinsa itu apa","Rekinsa adalah bidang teknik yang mempelajari instrumen pengukuran dan sistem otomasi berbasis kontrol."
+"rekisa apa","Rekayasa Instrumentasi dan Automasi adalah bidang teknik yang menggabungkan ilmu pengukuran (instrumentasi) dan otomatisasi untuk merancang, membangun, dan mengoperasikan sistem cerdas yang mengukur, mengontrol, serta mengotomatisasi proses industri atau sistem kompleks, mempersiapkan lulusan untuk menjadi ahli di industri 4.0 dengan prospek kerja luas di manufaktur, energi, hingga pemerintahan"
+"ria iter a apa","RIA ITERA adalah program studi yang berfokus pada instrumentasi, kontrol, dan otomasi industri."
+"apa fokus rekinsa","Fokus utamanya adalah pengukuran, automasi, kendali industri, dan integrasi teknologi modern seperti IoT."
+"mata kuliah rekinsa apa saja","Mata kuliah RIA meliputi Elektronika, Sensor & Transduser, Sistem Kendali, PLC, SCADA, IoT, Pengolahan Sinyal, Robotika, Pneumatik & Hidrolik, dan Instrumentasi Proses."
+"jumlah matkul rekinsa","Jumlah mata kuliah sekitar 55–65 tergantung kurikulum angkatan."
+"total sks rekinsa","Total SKS sekitar 144 SKS."
+"berapa lama kuliah rekinsa","Durasi normal 4 tahun atau 8 semester."
+"apa itu instrumentasi","Instrumentasi adalah ilmu tentang pengukuran fisik seperti suhu, tekanan, aliran, getaran, level, dan proses industrial."
+"fungsi instrumentasi industri","Untuk memonitor dan mengendalikan proses industri agar aman, stabil, dan efisien."
+"contoh instrumentasi industri","Contoh: sensor suhu, transmitter tekanan, flowmeter, level sensor, kontroler PID, SCADA, PLC."
+"apa itu sensor","Sensor adalah perangkat yang mendeteksi besaran fisik dan mengubahnya menjadi sinyal listrik."
+"apa itu aktuator","Aktuator adalah perangkat yang mengubah sinyal kontrol menjadi aksi mekanis seperti valve, motor, dan pompa."
+"apa itu sistem kontrol","Sistem kontrol adalah mekanisme yang mengatur proses secara otomatis agar mencapai kondisi tertentu."
+"apa itu otomasi industri","Otomasi industri adalah penggunaan sistem kontrol seperti PLC, robot, sensor, dan SCADA untuk mengoperasikan mesin tanpa campur tangan manusia."
+"perbedaan instrumentasi dan otomasi","Instrumentasi fokus pada pengukuran, sedangkan otomasi fokus pada pengendalian proses."
+"plc itu apa","PLC adalah Programmable Logic Controller, komputer industri untuk mengendalikan mesin dan proses."
+"fungsi plc","Untuk mengontrol logika, urutan kerja, interlocking, proses, dan perangkat industri."
+"bahasa pemrograman plc","Ladder Diagram, Function Block Diagram, Structured Text."
+"apa itu scada","SCADA adalah sistem pemantauan dan pengendalian jarak jauh pada industri."
+"fungsi scada","Memvisualisasi, memonitor, dan mengendalikan perangkat lapangan secara real-time."
+"perbedaan plc dan scada","PLC mengontrol proses, SCADA memonitor dan mengawasi proses dari level supervisi."
+"apa itu pid","PID adalah algoritma kontrol yang mengatur output berdasarkan Proportional, Integral, dan Derivative."
+"fungsi kontrol pid","Mengurangi error dan menjaga kestabilan proses industri."
+"apa itu iot dalam industri","IoT industri menghubungkan sensor, mesin, dan sistem kontrol ke internet untuk monitoring jarak jauh."
+"peran iot di rekinsa","Mahasiswa belajar membuat sistem pemantauan berbasis Wi-Fi, MQTT, Firebase, dan dashboard."
+"apakah rekinsa belajar pemrograman","Ya, termasuk C, Python, Ladder PLC, dan sedikit IoT/Embedded programming."
+"apakah rekinsa belajar arduino","Ya, Arduino digunakan untuk pengantar mikrokontroler dan instrumentasi."
+"apakah rekinsa belajar esp32","Ya, ESP32 digunakan untuk IoT, sensor, dan projek automasi."
+"pcb dipelajari di rekinsa","Ya, mahasiswa belajar desain PCB dasar untuk rangkaian instrumentasi."
+"rekinsa belajar apa saja","Rekinsa belajar instrumentasi, sistem kontrol, otomasi industri, PLC, SCADA, IoT, pemrograman, robotika dasar, dan pengolahan sinyal.  "
+"esp32 dipelajari di matkul apa","Biasanya di sistem digital Microcontroller, Pemrograman Instrumentasi Virtual, Pemrograman Web dan IoT."
+"apakah rekinsa cocok untuk yang suka coding","Cocok, tetapi fokus utama tetap pada kontrol, sensor, dan otomasi."
+"apakah rekinsa belajar robotik","Ya, tapi hanya dasar—lebih fokus pada kontrol dan sensor."
+"apa itu aktuator pneumatik","Aktuator pneumatik bekerja menggunakan tekanan udara untuk menghasilkan gerakan."
+"apa itu aktuator hidrolik","Aktuator hidrolik menggunakan fluida bertekanan untuk menghasilkan gaya besar."
+"apa itu flow meter","Flow meter adalah alat untuk mengukur laju aliran fluida."
+"apa itu termokopel","Termokopel adalah sensor suhu yang bekerja berdasarkan beda potensial dua logam."
+"apa itu pt100","PT100 adalah sensor suhu berbasis resistansi platina 100 ohm."
+"apa itu pressure transmitter","Pressure transmitter adalah alat untuk mengukur tekanan dan mengubahnya menjadi sinyal standar (4–20 mA)."
+"fungsi pressure transmitter","Mengirimkan nilai tekanan ke PLC atau DCS dalam bentuk sinyal analog."
+"apa itu level sensor","Sensor untuk mengukur ketinggian fluida di tangki."
+"jenis level sensor","Ultrasonik, radar, kapasitif, pelampung, dan pressure-based."
+"apa itu ultrasonic sensor","Ultrasonic sensor mengukur jarak menggunakan gelombang ultrasonik."
+"kenapa ultrasonic cocok untuk level","Karena mampu mengukur tanpa kontak langsung dengan fluida."
+"apa itu dcs","DCS adalah Distributed Control System untuk pabrik besar."
+"perbedaan dcs dan scada","DCS untuk kontrol proses besar dan kompleks, SCADA untuk monitoring."
+"apa itu hmi","HMI adalah interface visual untuk operator melihat status alat dan proses."
+"jumlah mahasiswa rekinsa","Jumlah mahasiswa aktif ± 500–700 mahasiswa."
+"gelar lulusan rekinsa","Sarjana Teknik (S.T)."
+"prospek kerja rekinsa","Industri manufaktur, energi, migas, otomasi, pabrik makanan, water treatment, dan IoT."
+"apakah bisa masuk migas","Ya, karena migas menggunakan banyak sistem instrumentasi dan kontrol."
+"alasan rekinsa cocok untuk migas","Karena migas membutuhkan pengukuran tekanan, suhu, flow, valve control, dan SCADA."
+"apakah rekinsa bisa kerja di PLN","Bisa, terutama di bidang kontrol sistem, proteksi, dan monitoring."
+"bisa kerja di pabrik makanan","Bisa, karena industri pangan sangat otomatis dengan sensor suhu, flow, dan PLC."
+"bisa kerja di otomotif","Bisa, terutama bagian kontrol, sensor, dan automasi produksi."
+"bisa kerja di industri robotik","Bisa, tetapi fokusnya tetap pada sensor dan kontrol, bukan desain robot."
+"tugas akhir rekinsa seperti apa","Biasanya tentang sistem kontrol, instrumentasi, IoT industri, monitoring, dan automasi."
+"contoh judul ta rekinsa","Monitoring suhu & kelembaban berbasis IoT; Kendali level air berbasis PID; Deteksi gas otomatis."
+"syarat sempro rekinsa","Syarat Sempro RIA meliputi: lulus ≥100 SKS, proposal bab 1–3 selesai, bimbingan minimal 3 kali, dan persetujuan dosen pembimbing."
+"syarat semhas","Semhas mensyaratkan laporan final, revisi sempro selesai, dan persetujuan pembimbing."
+"kapan bisa ambil kp","Setelah lulus minimal 80 SKS."
+"syarat kp","Lulus ≥80 SKS dan sudah mengambil mata kuliah kunci."
+"apa itu sempro","Seminar Proposal adalah presentasi rencana penelitian Tugas Akhir."
+"apa itu semhas","Seminar Hasil adalah presentasi hasil Tugas Akhir."
+"bedanya sempro dan semhas","Sempro menjelaskan rencana, Semhas menjelaskan hasil penelitian."
+"rekinsa belajar pengolahan sinyal","Ya, termasuk filtering, FFT, dan re-sampling."
+"rekinsa belajar kecerdasan buatan","AI dipelajari dasar untuk keperluan prediksi atau kontrol cerdas."
+"rekinsa belajar citra digital","Ya, namun sebagai pengantar."
+"apa itu sensor gas","Sensor yang mendeteksi konsentrasi gas tertentu, misal MQ-2, MQ-135."
+"apa itu sensor cahaya","Sensor yang mendeteksi intensitas cahaya, seperti LDR."
+"apa itu encoder","Encoder adalah sensor posisi untuk mendeteksi putaran motor."
+"apa itu servo","Servo adalah motor yang dapat dikendalikan sudutnya."
+"apa itu motor dc","Motor yang bekerja dengan arus searah."
+"apa itu vfd","VFD adalah inverter untuk mengontrol kecepatan motor induksi."
+"pemograman apa yang dipelajari","C, Python, Ladder Diagram, dan Structured Text."
+"apakah rekinsa belajar elektronika","Ya, dasar elektronika adalah pondasi instrumentasi."
+"apakah rekinsa banyak praktikum","Ya, banyak praktik sensor, kontrol, PLC, dan IoT."
+"apakah rekinsa belajar mesin industri","Belajar interfacing, bukan permesinan detail."
+"apa saja lab rekinsa","Lab Kontrol, Lab Sensor, Lab Elektronika, Lab IoT, Lab Pneumatik."
+"fungsi lab kontrol","Untuk eksperimen sistem PID, plant, aktuator, dan sensor."
+"fungsi lab pneumatik","Untuk belajar aktuator udara, valve, dan sistem kontrol tekanan."
+"fungsi lab sensor","Untuk kalibrasi, pengujian, dan eksperimen berbagai sensor industri."
+"fungsi lab elektronika","Untuk rangkaian dasar, sinyal, dan interfacing mikrokontroler."
+"fungsi lab iot","Untuk eksperimen konektivitas, data logging, dan dashboard IoT."
+"Apa keunggulan Prodi Rekayasa Instrumentasi dan Automasi dibanding jurusan teknik lainnya di ITERA?","Keunggulan Prodi Rekayasa Instrumentasi dan Automasi terletak pada fokusnya yang spesifik pada sistem pengukuran, kontrol, dan otomasi industri. Mahasiswa tidak hanya belajar teori, tetapi juga banyak praktik langsung dengan alat-alat industri yang relevan, sehingga siap menghadapi tantangan di dunia kerja."
+"Bagaimana keseimbangan antara teori dan praktik di Prodi Rekayasa Instrumentasi dan Automasi?","Di Prodi Rekayasa Instrumentasi dan Automasi, terdapat keseimbangan yang baik antara teori dan praktik. Mahasiswa tidak hanya mempelajari konsep-konsep dasar melalui kuliah, tetapi juga diajak untuk langsung menerapkannya melalui berbagai praktikum di laboratorium, proyek-proyek, dan kerja praktik di industri."
+"Apa saja tantangan yang dihadapi mahasiswa selama kuliah di Prodi Rekayasa Instrumentasi dan Automasi?","Tantangan utama yang dihadapi mahasiswa di Prodi Rekayasa Instrumentasi dan Automasi meliputi pemahaman konsep-konsep teknis yang kompleks, keterampilan praktis dalam menggunakan alat-alat industri, serta kemampuan untuk beradaptasi dengan teknologi yang terus berkembang. Namun, dengan bimbingan dosen dan kerja keras, mahasiswa dapat mengatasi tantangan tersebut."
+"Bagaimana Prodi Rekayasa Instrumentasi dan Automasi mempersiapkan mahasasiswa untuk menghadapi perkembangan teknologi di masa depan?","Prodi Rekayasa Instrumentasi dan Automasi mempersiapkan mahasiswa dengan mengintegrasikan materi tentang teknologi terbaru seperti IoT, sistem cerdas, dan digitalisasi industri ke dalam kurikulum. Selain itu, mahasiswa didorong untuk mengikuti seminar, workshop, dan proyek riset yang berfokus pada inovasi teknologi."
+"Apa saja kegiatan ekstrakurikuler yang dapat diikuti oleh mahasiswa Prodi Rekayasa Instrumentasi dan Automasi?","Mahasiswa Prodi Rekayasa Instrumentasi dan Automasi dapat mengikuti berbagai kegiatan ekstrakurikuler seperti klub robotika, kompetisi otomasi industri, seminar teknologi, serta organisasi kemahasiswaan yang berfokus pada pengembangan soft skills dan networking di bidang teknik."
+"sensor apa yang paling sering digunakan di industri?","Sensor yang paling sering digunakan di industri antara lain sensor suhu (thermocouple, RTD), sensor tekanan (pressure transmitter), flow meter, level sensor, dan sensor proximity. Sensor-sensor ini sangat penting untuk memantau dan mengendalikan proses industri secara efektif."
+"sensor apa yang dipelajari di rekinsa","Di Rekayasa Instrumentasi dan Automasi, mahasiswa mempelajari berbagai jenis sensor seperti sensor suhu (thermocouple, PT100), sensor tekanan, flow meter, level sensor (ultrasonik, radar), sensor cahaya (LDR), sensor gas (MQ series), dan sensor posisi (encoder)."
+"sensor adalah apa saja","Sensor adalah perangkat yang mendeteksi perubahan fisik atau kimia di lingkungan dan mengubahnya menjadi sinyal listrik. Contoh sensor meliputi sensor suhu, tekanan, aliran, level, cahaya, gas, dan posisi."
+"aktuator apa yang sering digunakan di industri","Aktuator yang sering digunakan di industri meliputi katup solenoid, motor listrik (DC, AC, servo), aktuator pneumatik, aktuator hidrolik, dan aktuator stepper. Aktuator ini berfungsi untuk mengubah sinyal kontrol menjadi gerakan mekanis dalam proses industri."
+"aktuator adalah apa saja","Aktuator adalah perangkat yang mengubah sinyal kontrol menjadi gerakan mekanis. Contoh aktuator meliputi motor listrik (DC, AC, servo), katup solenoid, aktuator pneumatik, aktuator hidrolik, dan aktuator stepper."
+"labview itu apa","LabVIEW adalah perangkat lunak pemrograman grafis yang digunakan untuk akuisisi data, pengolahan sinyal, dan kontrol instrumen. LabVIEW memungkinkan pengguna untuk membuat aplikasi dengan antarmuka pengguna grafis (GUI) yang intuitif."
+"fungsi labview","Fungsi LabVIEW meliputi akuisisi data dari sensor, pengolahan sinyal, kontrol instrumen, dan pembuatan antarmuka pengguna grafis (GUI) untuk visualisasi data dan interaksi dengan sistem."
+"apakah rekinsa belajar labview","Ya, di Prodi Rekayasa Instrumentasi dan Automasi, mahasiswa belajar menggunakan LabVIEW untuk akuisisi data, pengolahan sinyal, dan kontrol instrumen sebagai bagian dari kurikulum mereka."
+"apakah rekinsa belajar matlab","Ya, mahasiswa Rekayasa Instrumentasi dan Automasi juga belajar menggunakan MATLAB untuk analisis data, pemodelan sistem, dan simulasi kontrol sebagai bagian dari mata kuliah mereka."
+"apa itu semantic qa model v4","Semantic QA Model V4 adalah model pembelajaran mesin yang dirancang untuk memahami dan menjawab pertanyaan berbasis konteks dengan menggunakan teknik pemrosesan bahasa alami dan representasi semantik yang lebih canggih dibandingkan versi sebelumnya."
+"kaprodi rekinsa siapa","Ketua Program Studi Rekayasa Instrumentasi dan Automasi (RIA) dapat berubah tiap periode. Untuk informasi terbaru, silakan kunjungi website resmi ITERA di https://ia.itera.ac.id/."
+pertanyaan,jawaban
+pertanyaan,jawaban
+"Apa saja mata kuliah [SEMESTER_1] RIA?","Berikut adalah daftar lengkap mata kuliah [SEMESTER_1] Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA:
+
+1. Matematika I — 4 SKS
+2. Fisika Dasar I — 4 SKS
+3. Kimia Dasar I — 2 SKS
+4. Biologi — 2 SKS
+5. Bahasa Indonesia — 2 SKS
+6. Pengantar Komputer dan Software 1 — 2 SKS
+7. Olahraga — 2 SKS
+
+Total SKS Semester 1: 18 SKS."
+pertanyaan,jawaban
+"Apa saja mata kuliah [SEMESTER_2] RIA?","Berikut adalah daftar lengkap mata kuliah [SEMESTER_2] Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA:
+
+1. Matematika II — 4 SKS
+2. Fisika Dasar II — 4 SKS
+3. Kimia Dasar II — 2 SKS
+4. Bahasa Inggris — 2 SKS
+5. Pengantar Komputer dan Software 2 — 2 SKS
+6. Lingkungan Hidup Sumatera — 2 SKS
+7. Pengantar Instrumentasi dan Automasi — 2 SKS
+
+Total SKS Semester 2: 18 SKS."
+pertanyaan,jawaban
+"Apa saja mata kuliah [SEMESTER_3] RIA?","Berikut adalah daftar mata kuliah [SEMESTER_3] Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA:
+
+1. Gambar Teknik — 2 SKS
+2. Sistem Kontrol Dasar — 2 SKS
+3. Rangkaian Listrik — 3 SKS
+4. Probabilitas dan Statistik — 2 SKS
+5. Matematika Teknik I — 2 SKS
+6. Elektronika — 3 SKS
+7. Sistem Digital dan Mikrokontroler — 3 SKS
+8. Laboratorium IA I — 2 SKS
+
+Total SKS Semester 3: 19 SKS."
+pertanyaan,jawaban
+"Apa saja mata kuliah [SEMESTER_4] RIA?","Berikut daftar mata kuliah [SEMESTER_4] Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA:
+
+1. Metode Pengukuran dan Kalibrasi — 3 SKS
+2. Matematika Teknik II — 2 SKS
+3. Sinyal dan Sistem Kendali — 2 SKS
+4. Pemrograman Web dan IoT Instrumentasi — 2 SKS
+5. Pemrograman Instrumentasi Virtual — 2 SKS
+6. Analisis Kegagalan — 3 SKS
+7. Dinamika Sistem — 2 SKS
+8. Pengolahan Sinyal Digital — 2 SKS
+9. Laboratorium IA II — 2 SKS
+10. Agama — 2 SKS
+11. Kewarganegaraan — 2 SKS
+
+Total SKS Semester 4: 24 SKS."
+pertanyaan,jawaban
+"Apa saja mata kuliah [SEMESTER_5] RIA?","Berikut daftar mata kuliah [SEMESTER_5] Program Studi RIA ITERA:
+
+1. Metode Penelitian — 2 SKS
+2. Sensor Aktuator dan Transduser — 2 SKS
+3. Sistem Kontrol Otomasi — 3 SKS
+4. Pemrograman PLC dan SCADA — 2 SKS
+5. Sistem Instrumentasi Industri — 3 SKS
+6. Robotika dan Mekatronika — 2 SKS
+7. Laboratorium IA III — 1 SKS
+8. KKN — 2 SKS
+9. Pancasila — 2 SKS
+10. Studium Generale — 2 SKS
+
+Total SKS Semester 5: 21 SKS."
+pertanyaan,jawaban
+"Apa saja mata kuliah [SEMESTER_6] RIA?","Berikut daftar mata kuliah [SEMESTER_6] Program Studi RIA ITERA:
+
+1. SCADA dan Instrumentasi — 3 SKS
+2. Pneumatik dan Hidrolik — 3 SKS
+3. K3 Instrumentasi — 2 SKS
+4. Etika Profesi dan Kerja Praktik — 2 SKS
+5. Kewirausahaan dan Bisnis Digital — 2 SKS
+6. Sistem Sensor dan Aktuator — 2 SKS
+7. Praktikum Sistem Sensor dan Aktuator — 1 SKS
+8. Komunikasi Data dan Telemetri — 2 SKS
+9. Praktikum Komunikasi Data dan Telemetri — 1 SKS
+10. Kecerdasan Buatan — 2 SKS
+
+Total SKS Semester 6: 20 SKS."
+pertanyaan,jawaban
+"Apa saja mata kuliah [SEMESTER_7] RIA?","Berikut daftar mata kuliah [SEMESTER_7] Program Studi RIA ITERA:
+
+1. Sistem Energi & Energi Terbarukan — 2 SKS
+2. Manajemen Proyek — 2 SKS
+3. IoT Instrumentasi — 2 SKS
+4. Praktikum IoT Instrumentasi — 1 SKS
+5. Sistem Akuisisi Data — 2 SKS
+6. Sistem Instrumentasi Visual — 3 SKS
+7. Sistem Robot Otomatis — 3 SKS
+8. Perancangan dan Integrasi Sistem — 3 SKS
+9. Sistem Kontrol Proses — 2 SKS
+
+Total SKS Semester 7: 20 SKS."
+pertanyaan,jawaban
+"Apa saja mata kuliah [SEMESTER_8] RIA?","Berikut mata kuliah [SEMESTER_8] Program Studi RIA ITERA:
+
+1. Tugas Akhir — 4 SKS
+
+Total SKS Semester 8: 4 SKS."
+
+
+"Sebutkan semua mata kuliah RIA","Berikut adalah daftar lengkap seluruh mata kuliah Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA dari Semester 1 sampai Semester 8:
+
+SEMESTER 1:
+1. Matematika I — 4 SKS
+2. Fisika Dasar I — 4 SKS
+3. Kimia Dasar I — 2 SKS
+4. Biologi — 2 SKS
+5. Bahasa Indonesia — 2 SKS
+6. Pengantar Komputer dan Software 1 — 2 SKS
+7. Olahraga — 2 SKS
+
+SEMESTER 2:
+1. Matematika II — 4 SKS
+2. Fisika Dasar II — 4 SKS
+3. Kimia Dasar II — 2 SKS
+4. Bahasa Inggris — 2 SKS
+5. Pengantar Komputer dan Software 2 — 2 SKS
+6. Lingkungan Hidup Sumatera — 2 SKS
+7. Pengantar Instrumentasi dan Automasi — 2 SKS
+
+SEMESTER 3:
+1. Gambar Teknik — 2 SKS
+2. Sistem Kontrol Dasar — 2 SKS
+3. Rangkaian Listrik — 3 SKS
+4. Probabilitas dan Statistik — 2 SKS
+5. Matematika Teknik I — 2 SKS
+6. Elektronika — 3 SKS
+7. Sistem Digital dan Mikrokontroler — 3 SKS
+8. Laboratorium IA I — 2 SKS
+
+SEMESTER 4:
+1. Metode Pengukuran dan Kalibrasi — 3 SKS
+2. Matematika Teknik II — 2 SKS
+3. Sinyal dan Sistem Kendali — 2 SKS
+4. Pemrograman Web dan IoT Instrumentasi — 2 SKS
+5. Pemrograman Instrumentasi Virtual — 2 SKS
+6. Analisis Kegagalan & Pemecahan Masalah (Elektronik) — 3 SKS
+7. Dinamika Sistem — 2 SKS
+8. Pengolahan Sinyal Digital dan Praktikum — 2 SKS
+9. Laboratorium IA II — 2 SKS
+10. Agama — 2 SKS
+11. Kewarganegaraan — 2 SKS
+
+SEMESTER 5:
+1. Metode Penelitian — 2 SKS
+2. Sensor Aktuator dan Transduser — 2 SKS
+3. Sistem Kontrol Otomasi — 3 SKS
+4. Pemrograman PLC dan SCADA — 2 SKS
+5. Sistem Instrumentasi Industri — 3 SKS
+6. Robotika dan Mekatronika — 2 SKS
+7. Laboratorium IA III — 1 SKS
+8. KKN — 2 SKS
+9. Pancasila — 2 SKS
+10. Studium Generale — 2 SKS
+
+SEMESTER 6:
+1. SCADA dan Instrumentasi — 3 SKS
+2. Pneumatik dan Hidrolik — 3 SKS
+3. K3 Instrumentasi — 2 SKS
+4. Etika Profesi dan KP — 2 SKS
+5. Kewirausahaan dan Bisnis Digital — 2 SKS
+6. Sistem Sensor dan Aktuator — 2 SKS
+7. Praktikum Sistem Sensor dan Aktuator — 1 SKS
+8. Komunikasi Data dan Telemetri — 2 SKS
+9. Praktikum Komunikasi Data dan Telemetri — 1 SKS
+10. Kecerdasan Buatan — 2 SKS
+
+SEMESTER 7:
+1. Sistem Energi & Energi Terbarukan — 2 SKS
+2. Manajemen Proyek — 2 SKS
+3. IoT Instrumentasi — 2 SKS
+4. Praktikum IoT Instrumentasi — 1 SKS
+5. Sistem Akuisisi Data Pencitraan — 2 SKS
+6. Sistem Instrumentasi Visual — 3 SKS
+7. Sistem Robot Otomatis — 3 SKS
+8. Perancangan dan Integrasi Sistem — 3 SKS
+9. Sistem Kontrol Proses — 2 SKS
+
+SEMESTER 8:
+1. Tugas Akhir — 4 SKS"
+"siapa saja nama nama dosen rekinsa","Berikut daftar dosen Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA:
+
+1. Sabar, M.Si.
+2. Yusuf Affandi, M.Sc.
+3. Joni, M.Si.
+4. Kisna Pertiwi, M.Si.
+5. Rhahmi Adni Pesma, M.Si.
+6. Achmad Chalid Afif Alfajrin, M.Ling.
+7. Yudha Hamdi Arzi, M.Si.
+8. Rizki Yustisia Sari, S.T., M.T.I.
+9. Mardhiyatna, S.Si., M.Si.
+10. Nazuwatussya'diyah, S.T., M.T.
+11. Ronal, M.Kom.
+12. Gelard Untirtha Pratama, S.Kom.,M.Komp.
+13. Fadli Hastito, M.T."
+
+"syarat sempro rekinsa","Berikut syarat umum Seminar Proposal (Sempro) Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA:
+
+1. Telah lulus minimal 80 SKS.
+2. Menyelesaikan mata kuliah inti Prodi.
+3. Telah mengambil Metode Penelitian.
+4. Proposal telah disetujui dosen pembimbing.
+5. Dokumen Sempro sudah lengkap.
+6. Administrasi Sempro telah disetujui oleh Prodi."
+
+"syarat KP rekinsa","Syarat Kerja Praktik (KP) Program Studi RIA ITERA:
+
+1. Telah lulus minimal 90 SKS.
+2. Lulus mata kuliah dasar instrumentasi & kontrol.
+3. Memiliki tempat KP yang relevan (pabrik, industri, lembaga riset).
+4. Proposal KP disetujui dosen pembimbing.
+5. Mengurus administrasi di Prodi."
+
+"syarat sidang akhir rekinsa","Syarat Sidang Tugas Akhir Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA:
+
+1. Lulus semua mata kuliah kecuali TA.
+2. TA telah disetujui pembimbing.
+3. Laporan TA lengkap.
+4. Telah melakukan Semhas.
+5. Bukti bebas laboratorium.
+6. Administrasi sidang telah disetujui Prodi."
+
+"profil rekinsa itu apa","Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA adalah program studi yang berfokus pada teknologi pengukuran, sistem kontrol, sensor, aktuator, dan otomasi industri. RIA mendidik mahasiswa untuk mampu merancang, mengembangkan, dan mengimplementasikan sistem instrumentasi dan kontrol dalam berbagai proses industri modern."
+
+"jumlah mahasiswa rekinsa","Jumlah mahasiswa aktif Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA berada pada kisaran 150–250 mahasiswa dari berbagai angkatan."
+pertanyaan,jawaban
+"Apa visi Prodi RIA ITERA?","Menjadi program studi yang unggul, inovatif dan berdaya saing internasional dalam bidang rekayasa instrumentasi dan automasi serta mampu memberikan kontribusi nyata bagi industri dan masyarakat."
+"Apa misi Prodi RIA ITERA?","1. Menyelenggarakan pendidikan yang bermutu dan relevan dengan kebutuhan industri. 2. Mengembangkan penelitian dan pengabdian yang berdampak. 3. Menjalin kolaborasi dengan industri dan lembaga nasional maupun internasional. 4. Mencetak lulusan yang kompeten dan adaptif di era Industri 4.0."
+"Apa sejarah Prodi RIA ITERA?","Prodi Rekayasa Instrumentasi dan Automasi (RIA) dibuka pada tahun 2022 sebagai respon kebutuhan tenaga ahli di bidang instrumentasi dan otomasi industri. Prodi ini memfokuskan pada perancangan sistem kontrol, sensor, aktuator, dan teknologi otomasi yang mendukung transformasi industri digital."
+"Siapa saja dosen Prodi RIA ITERA?","Beberapa dosen Prodi RIA ITERA meliputi: Dr. Sabar, M.Si, Dr. Yusuf Affandi, M.Sc, Kisna Pertiwi, M.Si, Rhahmi Adni Pesma, M.Si, Achmad Chalid Afif, M.Ling, Yudha Hamdi Arzi, M.Si, Rizki Yustisia Sari, M.T.I, dan dosen terkait lainnya."
+"Apa tujuan Prodi RIA ITERA?","Menghasilkan lulusan yang kompeten di bidang instrumentasi dan automasi, mampu merancang sistem kontrol, memiliki keterampilan teknis tinggi serta dapat beradaptasi dengan kebutuhan industri modern."
+"Apa ciri khas Prodi RIA ITERA?","Berfokus pada sistem kontrol, sensor, aktuator, IoT, dan otomasi industri dengan pendekatan praktikum yang kuat serta kolaborasi industri yang intensif."
+"Apa persyaratan mengambil Tugas Akhir (TA)?","Mahasiswa harus aktif, telah menempuh minimal 110 SKS, IPK ≥ 2.0, telah lulus Metodologi Penelitian, memiliki dosen pembimbing, serta telah melakukan seminar proposal."
+"Bagaimana cara daftar TA Prodi RIA?","Mahasiswa mengajukan proposal TA melalui sistem akademik, memilih dosen pembimbing, mengunggah dokumen proposal, lalu menunggu verifikasi prodi sebelum dapat melakukan seminar."
+"Apa itu Seminar Proposal (Sempro)?","Seminar Proposal adalah tahapan untuk mempresentasikan konsep TA di depan dosen penguji agar mendapatkan persetujuan sebelum masuk tahap pengerjaan."
+"Apa syarat boleh sidang TA?","Seluruh mata kuliah telah lulus, TA telah disetujui, laporan TA selesai, bebas dari pelanggaran akademik, dan telah melewati seminar proposal."
+"Bagaimana alur TA di RIA ITERA?","1. Menyusun proposal. 2. Mendaftar TA. 3. Melakukan seminar proposal. 4. Mengerjakan TA. 5. Mengunggah laporan. 6. Sidang TA."
+"Apa prospek kerja lulusan RIA?","Automation Engineer, Instrumentation Engineer, Control System Engineer, IoT Engineer, Maintenance Engineer, Researcher, dan Entrepreneur di sektor industri."
+"Apa bidang kajian utama RIA?","Instrumentasi, otomasi, sistem kontrol, IoT, robotika, sensor dan aktuator, SCADA, dan sistem industri."
+"Apa diferensiasi RIA dibanding prodi lain?","Menggabungkan instrumentasi dengan otomasi dan IoT secara komprehensif serta fokus pada sistem industri modern."
+"Apa fasilitas lab Prodi RIA?","Laboratorium kontrol, elektronika, sensor-aktuator, SCADA, robotika, IoT, dan sistem otomasi industri."
+"visi rekinsa apa saja","Visi Prodi Rekayasa Instrumentasi dan Automasi (RIA) ITERA adalah Menjadi Program Studi Rekayasa Instrumentasi dan Automasi yang unggul, inovatif, solutif dan diakui baik secara nasional maupun internasional serta menjadi inspirasi dalam ilmu pengetahuan dan teknologi rekayasa Instrumentasi dan Automasi yang mampu meningkatkan kesejahteraan bangsa Indonesia dengan memberdayakan potensi wilayah di Sumatera dan Indonesia."
+"misi rekinsa apa saja","Misi Prodi Rekayasa Instrumentasi dan Automasi (RIA) ITERA meliputi: 1. Menyelenggarakan pendidikan tinggi yang bermutu di bidang rekayasa instrumentasi dan automasi yang sesuai dengan kebutuhan industri dan perkembangan teknologi. 2. Melaksanakan penelitian yang inovatif dan aplikatif di bidang rekayasa instrumentasi dan automasi untuk mendukung kemajuan ilmu pengetahuan dan teknologi. 3. Melakukan pengabdian kepada masyarakat melalui penerapan ilmu pengetahuan dan teknologi rekayasa instrumentasi dan automasi yang bermanfaat bagi masyarakat. 4. Membangun kerjasama dengan industri, institusi pendidikan, dan lembaga penelitian baik di tingkat nasional maupun internasional untuk meningkatkan kualitas pendidikan, penelitian, dan pengabdian kepada masyarakat."
+"tujuan rekinsa apa saja","Tujuan Prodi Rekayasa Instrumentasi dan Automasi (RIA) ITERA adalah: 
+1. Menghasilkan sarjana Rekayasa Instrumentasi dan Automasi yang unggul, professional, dan berkarakter serta mampu beradaptasi dan memecahkan persoalanpersoalan di bidang pekerjaannya dengan menggunakan keilmuan dan metodologi yang telah dipelajarinya sehingga mampu bersaing di era VUCA
+2. Menghasilkan penelitian dan pengabdian serta mengaplikasikan hasil- hasil penelitian kepada masyarakat untuk memberikan solusi dan manfaat untuk permasalahan dibidang Instrumentasi dan Automasi dalam upaya peningkatan kualitas kehidupan yang berkelanjutan.
+3. Memperluas dan meningkatkan jaringan kerjasama dengan berbagai lembaga pemerintahan/swasta dan industri di tingkat nasional maupun internasional."
+"akreditasi rekinsa apa","Program Studi Rekayasa Instrumentasi dan Automasi (RIA) ITERA memiliki akreditasi B dari Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) Indonesia."
+"cara daftar tugas akhir rekinsa","1. Pendaftaran Pengajuan Topik dan Pembimbing
+Mahasiswa diharapkan melakukan inisiasi pendekatan dengan dosen pada Program Studi Rekayasa Instrumentasi dan Automasi, serta mulai memahami latar belakang kepakaran masing-masing dosen. Berdasarkan hasil diskusi tersebut, mahasiswa dapat menyesuaikan topik penelitian yang diminati dengan keahlian, latar pendidikan, dan kompetensi dosen yang bersangkutan. Mahasiswa dapat mengajukan judul tugas akhir secara mandiri, atau memilih dari daftar Usulan Judul TA yang tersedia melalui tautan berikut: 👉 Usulan Judul TA. Setelah judul dan pembimbing disepakati, mahasiswa wajib menginput topik penelitian dan nama dosen pembimbing tugas akhir ke dalam: 👉 Formulir 1.ATA.
+2. Pendaftaran Seminar Proposal Tugas Akhir
+Setelah melakukan diskusi panjang dan intens dengan dosen pembimbing tugas akhir, mahasiswa merampungkan draf laporan proposal tugas akhir untuk diseminarkan pada seminar proposal tugas akhir atas persetujuan dosen pembimbing tugas akhir. Mahasiswa mendaftarkan diri untuk seminar proposal TA dan mengunggah laporan proposal tersebut melalui 👉 Formulir 2.ATA.
+3. Alur dan Syarat Tugas Akhir
+Mahasiswa dapat melihat informasi terkait syarat, alur, dan mekanisme pengerjaan tugas akhir sesuai pedoman yang berlaku. Dokumen pedoman tersebut menjadi acuan dalam menyusun laporan dan memenuhi tahapan administratif tugas akhir. Akses lengkap tersedia pada halaman 👉Alur & Syarat Tugas Akhir.
+4. Pedoman Penulisan Tugas Akhir
+Mahasiswa dapat mengakses pedoman lengkap mengenai format penulisan, struktur laporan, gaya selingkung, dan ketentuan lainnya melalui 👉 Buku Pedoman Penulisan TA. Bagi mahasiswa yang mengerjakan Tugas Akhir dalam bentuk alternatif (selain laporan TA konvensional), informasi lebih lanjut dapat diakses melalui tautan berikut: 👉 Bentuk Alternatif TA.
+5. Draft Jadwal Seminar Tugas Akhir
+Mahasiswa dapat mengakses draft jadwal seminar Tugas Akhir melalui 👉Draft Jadwal Seminar."
+
+
+
+
